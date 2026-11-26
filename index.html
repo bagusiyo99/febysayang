@@ -1,0 +1,800 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Untuk Kamu, Feby husnul khotimah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Caveat:wght@500;600&family=Nunito:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ====== KOLEKSI GAMBAR (bunga, daun, mawar, hati) — dipakai ulang di seluruh halaman ====== -->
+    <svg
+      width="0"
+      height="0"
+      style="position: absolute"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <defs>
+        <symbol id="bunga" viewBox="-50 -50 100 100">
+          <g fill="currentColor">
+            <ellipse cx="0" cy="-26" rx="17" ry="25" />
+            <ellipse cx="0" cy="-26" rx="17" ry="25" transform="rotate(72)" />
+            <ellipse cx="0" cy="-26" rx="17" ry="25" transform="rotate(144)" />
+            <ellipse cx="0" cy="-26" rx="17" ry="25" transform="rotate(216)" />
+            <ellipse cx="0" cy="-26" rx="17" ry="25" transform="rotate(288)" />
+          </g>
+          <g fill="#fff" opacity=".28">
+            <ellipse cx="0" cy="-28" rx="7" ry="14" />
+            <ellipse cx="0" cy="-28" rx="7" ry="14" transform="rotate(72)" />
+            <ellipse cx="0" cy="-28" rx="7" ry="14" transform="rotate(144)" />
+            <ellipse cx="0" cy="-28" rx="7" ry="14" transform="rotate(216)" />
+            <ellipse cx="0" cy="-28" rx="7" ry="14" transform="rotate(288)" />
+          </g>
+          <circle r="9" fill="#f6c45a" />
+          <circle r="3" cx="-3" cy="-3" fill="#fff" opacity=".6" />
+        </symbol>
+
+        <symbol id="mawar" viewBox="-50 -50 100 100">
+          <circle r="46" fill="#e0527c" />
+          <circle r="46" fill="none" stroke="#b82a5a" stroke-width="3" />
+          <path
+            d="M-32 -8 C-34 -40 34 -40 32 -6 C30 26 -28 32 -26 0 C-24 -24 20 -26 20 -4 C20 14 -10 16 -10 2"
+            fill="none"
+            stroke="#fff"
+            stroke-opacity=".65"
+            stroke-width="4.5"
+            stroke-linecap="round"
+          />
+          <path
+            d="M-40 14 C-30 36 10 44 30 30"
+            fill="none"
+            stroke="#b82a5a"
+            stroke-opacity=".45"
+            stroke-width="3"
+            stroke-linecap="round"
+          />
+        </symbol>
+
+        <symbol id="daun" viewBox="0 0 70 30">
+          <path d="M0 15 C18 -6 50 -6 70 15 C50 36 18 36 0 15Z" />
+          <path
+            d="M4 15 H62"
+            stroke="#fff"
+            stroke-opacity=".35"
+            stroke-width="1.5"
+            fill="none"
+          />
+        </symbol>
+
+        <symbol id="hati" viewBox="0 0 32 29">
+          <path
+            d="M16 28 C-6 12 4 -4 16 7 C28 -4 38 12 16 28Z"
+            fill="currentColor"
+          />
+        </symbol>
+
+        <!-- Rangkaian bunga untuk sudut halaman (digambar dari pojok kiri atas) -->
+        <symbol id="karangan" viewBox="0 0 320 320">
+          <g fill="#86ad92">
+            <g transform="translate(10 10) rotate(12)">
+              <use href="#daun" width="150" height="64" y="-32" />
+            </g>
+            <g transform="translate(10 10) rotate(78)">
+              <use href="#daun" width="150" height="64" y="-32" />
+            </g>
+            <g transform="translate(10 10) rotate(-12)">
+              <use href="#daun" width="110" height="47" y="-23" />
+            </g>
+            <g transform="translate(10 10) rotate(102)">
+              <use href="#daun" width="110" height="47" y="-23" />
+            </g>
+          </g>
+          <g fill="#6f9a7d">
+            <g transform="translate(10 10) rotate(36)">
+              <use href="#daun" width="190" height="81" y="-40" />
+            </g>
+            <g transform="translate(10 10) rotate(55)">
+              <use href="#daun" width="170" height="73" y="-36" />
+            </g>
+          </g>
+          <use
+            href="#bunga"
+            x="125"
+            y="5"
+            width="85"
+            height="85"
+            style="color: #ff9bb8"
+          />
+          <use
+            href="#bunga"
+            x="5"
+            y="125"
+            width="85"
+            height="85"
+            style="color: #ffb3c8"
+          />
+          <use
+            href="#bunga"
+            x="175"
+            y="115"
+            width="62"
+            height="62"
+            style="color: #ff7aa0"
+          />
+          <use
+            href="#bunga"
+            x="110"
+            y="190"
+            width="58"
+            height="58"
+            style="color: #ffc2d3"
+          />
+          <use href="#mawar" x="30" y="30" width="120" height="120" />
+        </symbol>
+      </defs>
+    </svg>
+
+    <!-- ====== KELOPAK JATUH ====== -->
+    <div class="hujan" aria-hidden="true">
+      <span
+        style="--x: 5%; --u: 14px; --dur: 13s; --tunda: -2s; --geser: 60px"
+      ></span>
+      <span
+        style="--x: 12%; --u: 10px; --dur: 17s; --tunda: -9s; --geser: -40px"
+      ></span>
+      <span
+        style="--x: 20%; --u: 16px; --dur: 15s; --tunda: -5s; --geser: 80px"
+      ></span>
+      <span
+        style="--x: 29%; --u: 11px; --dur: 19s; --tunda: -12s; --geser: -70px"
+      ></span>
+      <span
+        style="--x: 37%; --u: 13px; --dur: 14s; --tunda: -7s; --geser: 50px"
+      ></span>
+      <span
+        style="--x: 46%; --u: 15px; --dur: 18s; --tunda: -1s; --geser: -60px"
+      ></span>
+      <span
+        style="--x: 54%; --u: 10px; --dur: 16s; --tunda: -10s; --geser: 70px"
+      ></span>
+      <span
+        style="--x: 62%; --u: 14px; --dur: 20s; --tunda: -4s; --geser: -50px"
+      ></span>
+      <span
+        style="--x: 70%; --u: 12px; --dur: 15s; --tunda: -13s; --geser: 40px"
+      ></span>
+      <span
+        style="--x: 78%; --u: 16px; --dur: 17s; --tunda: -6s; --geser: -80px"
+      ></span>
+      <span
+        style="--x: 86%; --u: 11px; --dur: 14s; --tunda: -3s; --geser: 60px"
+      ></span>
+      <span
+        style="--x: 93%; --u: 13px; --dur: 18s; --tunda: -11s; --geser: -40px"
+      ></span>
+    </div>
+
+    <!-- ====== HERO ====== -->
+    <header class="hero">
+      <svg class="hias hias--kiri" aria-hidden="true">
+        <use href="#karangan" />
+      </svg>
+      <svg class="hias hias--kanan" aria-hidden="true">
+        <use href="#karangan" />
+      </svg>
+
+      <div class="hero__dalam">
+        <div class="hero__teks">
+          <p class="hero__kecil">
+            <svg class="ikon-hati" aria-hidden="true"><use href="#hati" /></svg>
+            Halaman kecil ini aku buat khusus untukmu
+          </p>
+          <h1>Untuk kamu,<br />Feby husnul khotimah.</h1>
+          <p class="hero__isi">
+            Pacar aku yang paling cantik jelita, klik satu" ya sayang
+          </p>
+          <a class="tombol" href="#kenangan">Foto yang aku suka</a>
+        </div>
+
+        <div class="hero__bingkai">
+          <figure class="hero__foto">
+            <img
+              src="images/foto3.jpg"
+              alt="Kamu dengan hijab krem, tersenyum tipis"
+            />
+          </figure>
+          <svg class="stiker s1" aria-hidden="true" style="color: #ff8fb0">
+            <use href="#bunga" />
+          </svg>
+          <svg class="stiker s2" aria-hidden="true"><use href="#mawar" /></svg>
+          <svg class="stiker s3" aria-hidden="true"><use href="#mawar" /></svg>
+          <svg class="stiker s4" aria-hidden="true" style="color: #ffb3c8">
+            <use href="#bunga" />
+          </svg>
+        </div>
+      </div>
+    </header>
+
+    <!-- ====== TAMAN BUNGA (tekan kuncup untuk mekar) ====== -->
+    <section class="bagian taman" aria-labelledby="judul-taman">
+      <svg
+        class="gelombang"
+        viewBox="0 0 1440 80"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        <path d="M0 40 C240 95 480 0 720 40 S1200 85 1440 30 V80 H0Z" />
+      </svg>
+      <h2 id="judul-taman">Taman kecil untukmu</h2>
+      <p class="taman__intro">
+        Sentuh kuncupnya satu per satu, lihat apa yang mekar.
+      </p>
+
+      <div class="kebun">
+        <button
+          class="kuncup"
+          type="button"
+          aria-pressed="false"
+          aria-label="Bunga cantik, tekan untuk mekar"
+          style="--warna: #ff8fb0; --tunda: 0s"
+        >
+          <svg viewBox="0 0 100 170" aria-hidden="true">
+            <path
+              class="batang"
+              d="M50 168 C46 140 54 110 50 78"
+              fill="none"
+              stroke="#7fa88a"
+              stroke-width="4"
+              stroke-linecap="round"
+            />
+            <g fill="#86ad92">
+              <g transform="translate(50 138) rotate(-30)">
+                <use href="#daun" width="34" height="15" y="-7" />
+              </g>
+              <g transform="translate(50 118) scale(-1 1) rotate(-30)">
+                <use href="#daun" width="30" height="13" y="-6" />
+              </g>
+            </g>
+            <g class="kuncup__tutup">
+              <ellipse cx="50" cy="66" rx="12" ry="20" fill="#ff8fb0" />
+              <path
+                d="M38 76 C40 62 46 52 50 48 C54 52 60 62 62 76 C56 84 44 84 38 76Z"
+                fill="#86ad92"
+              />
+            </g>
+            <g class="kuncup__mekar" style="color: #ff8fb0">
+              <use href="#bunga" x="5" y="14" width="90" height="90" />
+            </g>
+          </svg>
+          <span class="kuncup__kata">cantik</span>
+        </button>
+        <button
+          class="kuncup"
+          type="button"
+          aria-pressed="false"
+          aria-label="Bunga manis, tekan untuk mekar"
+          style="--warna: #ffb3c8; --tunda: 0.35s"
+        >
+          <svg viewBox="0 0 100 170" aria-hidden="true">
+            <path
+              class="batang"
+              d="M50 168 C46 140 54 110 50 78"
+              fill="none"
+              stroke="#7fa88a"
+              stroke-width="4"
+              stroke-linecap="round"
+            />
+            <g fill="#86ad92">
+              <g transform="translate(50 138) rotate(-30)">
+                <use href="#daun" width="34" height="15" y="-7" />
+              </g>
+              <g transform="translate(50 118) scale(-1 1) rotate(-30)">
+                <use href="#daun" width="30" height="13" y="-6" />
+              </g>
+            </g>
+            <g class="kuncup__tutup">
+              <ellipse cx="50" cy="66" rx="12" ry="20" fill="#ffb3c8" />
+              <path
+                d="M38 76 C40 62 46 52 50 48 C54 52 60 62 62 76 C56 84 44 84 38 76Z"
+                fill="#86ad92"
+              />
+            </g>
+            <g class="kuncup__mekar" style="color: #ffb3c8">
+              <use href="#bunga" x="5" y="14" width="90" height="90" />
+            </g>
+          </svg>
+          <span class="kuncup__kata">manis</span>
+        </button>
+        <button
+          class="kuncup"
+          type="button"
+          aria-pressed="false"
+          aria-label="Bunga ceria, tekan untuk mekar"
+          style="--warna: #ff7aa0; --tunda: 0.7s"
+        >
+          <svg viewBox="0 0 100 170" aria-hidden="true">
+            <path
+              class="batang"
+              d="M50 168 C46 140 54 110 50 78"
+              fill="none"
+              stroke="#7fa88a"
+              stroke-width="4"
+              stroke-linecap="round"
+            />
+            <g fill="#86ad92">
+              <g transform="translate(50 138) rotate(-30)">
+                <use href="#daun" width="34" height="15" y="-7" />
+              </g>
+              <g transform="translate(50 118) scale(-1 1) rotate(-30)">
+                <use href="#daun" width="30" height="13" y="-6" />
+              </g>
+            </g>
+            <g class="kuncup__tutup">
+              <ellipse cx="50" cy="66" rx="12" ry="20" fill="#ff7aa0" />
+              <path
+                d="M38 76 C40 62 46 52 50 48 C54 52 60 62 62 76 C56 84 44 84 38 76Z"
+                fill="#86ad92"
+              />
+            </g>
+            <g class="kuncup__mekar" style="color: #ff7aa0">
+              <use href="#bunga" x="5" y="14" width="90" height="90" />
+            </g>
+          </svg>
+          <span class="kuncup__kata">ceria</span>
+        </button>
+        <button
+          class="kuncup"
+          type="button"
+          aria-pressed="false"
+          aria-label="Bunga hangat, tekan untuk mekar"
+          style="--warna: #ff9bb8; --tunda: 1.05s"
+        >
+          <svg viewBox="0 0 100 170" aria-hidden="true">
+            <path
+              class="batang"
+              d="M50 168 C46 140 54 110 50 78"
+              fill="none"
+              stroke="#7fa88a"
+              stroke-width="4"
+              stroke-linecap="round"
+            />
+            <g fill="#86ad92">
+              <g transform="translate(50 138) rotate(-30)">
+                <use href="#daun" width="34" height="15" y="-7" />
+              </g>
+              <g transform="translate(50 118) scale(-1 1) rotate(-30)">
+                <use href="#daun" width="30" height="13" y="-6" />
+              </g>
+            </g>
+            <g class="kuncup__tutup">
+              <ellipse cx="50" cy="66" rx="12" ry="20" fill="#ff9bb8" />
+              <path
+                d="M38 76 C40 62 46 52 50 48 C54 52 60 62 62 76 C56 84 44 84 38 76Z"
+                fill="#86ad92"
+              />
+            </g>
+            <g class="kuncup__mekar" style="color: #ff9bb8">
+              <use href="#bunga" x="5" y="14" width="90" height="90" />
+            </g>
+          </svg>
+          <span class="kuncup__kata">bawel</span>
+        </button>
+        <button
+          class="kuncup"
+          type="button"
+          aria-pressed="false"
+          aria-label="Bunga sabar, tekan untuk mekar"
+          style="--warna: #ffc2d3; --tunda: 1.4s"
+        >
+          <svg viewBox="0 0 100 170" aria-hidden="true">
+            <path
+              class="batang"
+              d="M50 168 C46 140 54 110 50 78"
+              fill="none"
+              stroke="#7fa88a"
+              stroke-width="4"
+              stroke-linecap="round"
+            />
+            <g fill="#86ad92">
+              <g transform="translate(50 138) rotate(-30)">
+                <use href="#daun" width="34" height="15" y="-7" />
+              </g>
+              <g transform="translate(50 118) scale(-1 1) rotate(-30)">
+                <use href="#daun" width="30" height="13" y="-6" />
+              </g>
+            </g>
+            <g class="kuncup__tutup">
+              <ellipse cx="50" cy="66" rx="12" ry="20" fill="#ffc2d3" />
+              <path
+                d="M38 76 C40 62 46 52 50 48 C54 52 60 62 62 76 C56 84 44 84 38 76Z"
+                fill="#86ad92"
+              />
+            </g>
+            <g class="kuncup__mekar" style="color: #ffc2d3">
+              <use href="#bunga" x="5" y="14" width="90" height="90" />
+            </g>
+          </svg>
+          <span class="kuncup__kata">pintar</span>
+        </button>
+        <button
+          class="kuncup"
+          type="button"
+          aria-pressed="false"
+          aria-label="Bunga lucu, tekan untuk mekar"
+          style="--warna: #ff8fb0; --tunda: 1.75s"
+        >
+          <svg viewBox="0 0 100 170" aria-hidden="true">
+            <path
+              class="batang"
+              d="M50 168 C46 140 54 110 50 78"
+              fill="none"
+              stroke="#7fa88a"
+              stroke-width="4"
+              stroke-linecap="round"
+            />
+            <g fill="#86ad92">
+              <g transform="translate(50 138) rotate(-30)">
+                <use href="#daun" width="34" height="15" y="-7" />
+              </g>
+              <g transform="translate(50 118) scale(-1 1) rotate(-30)">
+                <use href="#daun" width="30" height="13" y="-6" />
+              </g>
+            </g>
+            <g class="kuncup__tutup">
+              <ellipse cx="50" cy="66" rx="12" ry="20" fill="#ff8fb0" />
+              <path
+                d="M38 76 C40 62 46 52 50 48 C54 52 60 62 62 76 C56 84 44 84 38 76Z"
+                fill="#86ad92"
+              />
+            </g>
+            <g class="kuncup__mekar" style="color: #ff8fb0">
+              <use href="#bunga" x="5" y="14" width="90" height="90" />
+            </g>
+          </svg>
+          <span class="kuncup__kata">lucu</span>
+        </button>
+        <button
+          class="kuncup"
+          type="button"
+          aria-pressed="false"
+          aria-label="Bunga tulus, tekan untuk mekar"
+          style="--warna: #ff7aa0; --tunda: 2.1s"
+        >
+          <svg viewBox="0 0 100 170" aria-hidden="true">
+            <path
+              class="batang"
+              d="M50 168 C46 140 54 110 50 78"
+              fill="none"
+              stroke="#7fa88a"
+              stroke-width="4"
+              stroke-linecap="round"
+            />
+            <g fill="#86ad92">
+              <g transform="translate(50 138) rotate(-30)">
+                <use href="#daun" width="34" height="15" y="-7" />
+              </g>
+              <g transform="translate(50 118) scale(-1 1) rotate(-30)">
+                <use href="#daun" width="30" height="13" y="-6" />
+              </g>
+            </g>
+            <g class="kuncup__tutup">
+              <ellipse cx="50" cy="66" rx="12" ry="20" fill="#ff7aa0" />
+              <path
+                d="M38 76 C40 62 46 52 50 48 C54 52 60 62 62 76 C56 84 44 84 38 76Z"
+                fill="#86ad92"
+              />
+            </g>
+            <g class="kuncup__mekar" style="color: #ff7aa0">
+              <use href="#bunga" x="5" y="14" width="90" height="90" />
+            </g>
+          </svg>
+          <span class="kuncup__kata">tulus</span>
+        </button>
+        <button
+          class="kuncup"
+          type="button"
+          aria-pressed="false"
+          aria-label="Bunga kuat, tekan untuk mekar"
+          style="--warna: #ffb3c8; --tunda: 2.45s"
+        >
+          <svg viewBox="0 0 100 170" aria-hidden="true">
+            <path
+              class="batang"
+              d="M50 168 C46 140 54 110 50 78"
+              fill="none"
+              stroke="#7fa88a"
+              stroke-width="4"
+              stroke-linecap="round"
+            />
+            <g fill="#86ad92">
+              <g transform="translate(50 138) rotate(-30)">
+                <use href="#daun" width="34" height="15" y="-7" />
+              </g>
+              <g transform="translate(50 118) scale(-1 1) rotate(-30)">
+                <use href="#daun" width="30" height="13" y="-6" />
+              </g>
+            </g>
+            <g class="kuncup__tutup">
+              <ellipse cx="50" cy="66" rx="12" ry="20" fill="#ffb3c8" />
+              <path
+                d="M38 76 C40 62 46 52 50 48 C54 52 60 62 62 76 C56 84 44 84 38 76Z"
+                fill="#86ad92"
+              />
+            </g>
+            <g class="kuncup__mekar" style="color: #ffb3c8">
+              <use href="#bunga" x="5" y="14" width="90" height="90" />
+            </g>
+          </svg>
+          <span class="kuncup__kata">ngambekan</span>
+        </button>
+        <button
+          class="kuncup"
+          type="button"
+          aria-pressed="false"
+          aria-label="Bunga ku sayang, tekan untuk mekar"
+          style="--warna: #ff9bb8; --tunda: 2.8s"
+        >
+          <svg viewBox="0 0 100 170" aria-hidden="true">
+            <path
+              class="batang"
+              d="M50 168 C46 140 54 110 50 78"
+              fill="none"
+              stroke="#7fa88a"
+              stroke-width="4"
+              stroke-linecap="round"
+            />
+            <g fill="#86ad92">
+              <g transform="translate(50 138) rotate(-30)">
+                <use href="#daun" width="34" height="15" y="-7" />
+              </g>
+              <g transform="translate(50 118) scale(-1 1) rotate(-30)">
+                <use href="#daun" width="30" height="13" y="-6" />
+              </g>
+            </g>
+            <g class="kuncup__tutup">
+              <ellipse cx="50" cy="66" rx="12" ry="20" fill="#ff9bb8" />
+              <path
+                d="M38 76 C40 62 46 52 50 48 C54 52 60 62 62 76 C56 84 44 84 38 76Z"
+                fill="#86ad92"
+              />
+            </g>
+            <g class="kuncup__mekar" style="color: #ff9bb8">
+              <use href="#bunga" x="5" y="14" width="90" height="90" />
+            </g>
+          </svg>
+          <span class="kuncup__kata">ku sayang</span>
+        </button>
+      </div>
+
+      <p class="taman__hitung">
+        <span id="jumlah-mekar">0</span> dari 9 bunga sudah mekar
+      </p>
+      <p class="taman__pesan" id="pesan-taman" hidden>
+        Semuanya mekar, seperti hatiku setiap kali ada kamu.
+      </p>
+    </section>
+
+    <!-- ====== GALERI POLAROID ====== -->
+    <section class="bagian galeri" id="kenangan">
+      <svg
+        class="gelombang"
+        viewBox="0 0 1440 80"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        <path d="M0 30 C300 90 600 0 900 45 S1300 70 1440 25 V80 H0Z" />
+      </svg>
+      <h2>Potret-potret yang paling aku sayang</h2>
+      <p class="galeri__intro">
+        Bukan karena fotonya bagus. Tapi karena ada kamu di dalamnya.
+      </p>
+
+      <div class="rak">
+        <figure class="polaroid p1">
+          <img
+            src="images/foto1.jpg"
+            alt="Kamu berhijab abu motif paisley di taman"
+            loading="lazy"
+          />
+          <svg class="jepit" aria-hidden="true" style="color: #ff8fb0">
+            <use href="#bunga" />
+          </svg>
+          <figcaption>sore di taman, kamu paling tenang</figcaption>
+        </figure>
+        <figure class="polaroid p2">
+          <img
+            src="images/foto2.jpg"
+            alt="Kamu mengedip sambil memegang hijab"
+            loading="lazy"
+          />
+          <svg class="jepit" aria-hidden="true"><use href="#mawar" /></svg>
+          <figcaption>kedipan jahil yang selalu menang</figcaption>
+        </figure>
+        <figure class="polaroid p3">
+          <img
+            src="images/foto4.jpg"
+            alt="Kamu berkacamata ungu dengan hijab hitam"
+            loading="lazy"
+          />
+          <svg class="jepit" aria-hidden="true" style="color: #ffb3c8">
+            <use href="#bunga" />
+          </svg>
+          <figcaption>kacamata ungu favoritku</figcaption>
+        </figure>
+        <figure class="polaroid p4">
+          <img
+            src="images/foto6.jpg"
+            alt="Kamu duduk di kafe sambil menopang dagu"
+            loading="lazy"
+          />
+          <svg class="jepit" aria-hidden="true"><use href="#mawar" /></svg>
+          <figcaption>kopinya enak, kamunya lebih</figcaption>
+        </figure>
+        <figure class="polaroid p5">
+          <img
+            src="images/foto5.jpg"
+            alt="Kamu berhijab cokelat di sore hari"
+            loading="lazy"
+          />
+          <svg class="jepit" aria-hidden="true" style="color: #ff7aa0">
+            <use href="#bunga" />
+          </svg>
+          <figcaption>cahaya sore pun kalah sama kamu</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ====== ALASAN ====== -->
+    <section class="bagian alasan">
+      <svg
+        class="gelombang"
+        viewBox="0 0 1440 80"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        <path d="M0 45 C250 0 520 90 800 40 S1250 10 1440 50 V80 H0Z" />
+      </svg>
+      <h2>Hal-hal kecil yang bikin aku jatuh cinta lagi dan lagi</h2>
+      <ul>
+        <li>
+          <svg class="bunga-kecil" aria-hidden="true" style="color: #ff8fb0">
+            <use href="#bunga" />
+          </svg>
+          <div>
+            <strong>Cara kamu tersenyum</strong>
+            <span>aku suka kamu senyum, kadang buat aku inget kamu hehehe</span>
+          </div>
+        </li>
+        <li>
+          <svg class="bunga-kecil" aria-hidden="true" style="color: #ffb3c8">
+            <use href="#bunga" />
+          </svg>
+          <div>
+            <strong>Cara kamu peduli</strong>
+            <span
+              >Kamu selalu ingat hal-hal kecil yang bahkan aku sendiri
+              lupa.</span
+            >
+          </div>
+        </li>
+        <li>
+          <svg class="bunga-kecil" aria-hidden="true" style="color: #ff7aa0">
+            <use href="#bunga" />
+          </svg>
+          <div>
+            <strong>Cara kamu jadi dirimu sendiri</strong>
+            <span
+              >Apa adanya, tanpa dibuat-buat. Itu yang paling aku suka.</span
+            >
+          </div>
+        </li>
+        <li>
+          <svg class="bunga-kecil" aria-hidden="true" style="color: #ff9bb8">
+            <use href="#bunga" />
+          </svg>
+          <div>
+            <strong>Cara kamu ada</strong>
+            <span
+              >Di hari baik maupun hari buruk, kamu tetap di sampingku.</span
+            >
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ====== SURAT ====== -->
+    <section class="bagian surat">
+      <svg
+        class="gelombang"
+        viewBox="0 0 1440 80"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        <path d="M0 35 C280 90 560 5 840 45 S1260 80 1440 20 V80 H0Z" />
+      </svg>
+      <svg class="hias hias--kanan-atas" aria-hidden="true">
+        <use href="#karangan" />
+      </svg>
+      <svg class="hias hias--kiri-bawah" aria-hidden="true">
+        <use href="#karangan" />
+      </svg>
+
+      <div class="surat__dalam">
+        <h2>Ada surat kecil untukmu</h2>
+        <details>
+          <summary>Buka suratnya</summary>
+          <div class="kertas">
+            <svg class="kertas__bunga" aria-hidden="true">
+              <use href="#mawar" />
+            </svg>
+            <p>Sayangku Febyyy,</p>
+            <p>
+              Aku berharap kamu bisa mencapai apa yang kamu inginkan, aku ingin
+              selalu ada di prosesmu. jgn sering ngambek ya sayang aku,
+              konsisten, dan jangan sering nangis. aku cinta kamuuuu
+            </p>
+            <p>
+              Terima kasih sudah support aku, dan sudah memilih untuk tinggal.
+              Aku tahu aku belum sempurna, tapi aku akan terus belajar menjadi
+              seseorang yang pantas untuk kamu banggakan.
+            </p>
+            <p>
+              Apa pun yang terjadi di depan sana, aku berharap kita bisa
+              melewatinya.
+            </p>
+            <p class="tanda">Selalu milikmu,<br />Bagus</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ====== PENUTUP ====== -->
+    <footer class="bagian kaki">
+      <svg
+        class="gelombang"
+        viewBox="0 0 1440 80"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        <path d="M0 40 C240 0 480 90 720 45 S1200 5 1440 45 V80 H0Z" />
+      </svg>
+      <svg class="hias hias--kiri-bawah" aria-hidden="true">
+        <use href="#karangan" />
+      </svg>
+      <svg class="hias hias--kanan-atas" aria-hidden="true">
+        <use href="#karangan" />
+      </svg>
+      <svg class="hati-besar" aria-hidden="true"><use href="#hati" /></svg>
+      <p class="kaki__besar">Aku sayang kamu.</p>
+      <p>Hari ini, besok, dan seterusnya.</p>
+    </footer>
+
+    <script>
+      // Taman bunga: tekan kuncup untuk mekar / menutup lagi
+      (function () {
+        var bunga = document.querySelectorAll(".kuncup");
+        var angka = document.getElementById("jumlah-mekar");
+        var pesan = document.getElementById("pesan-taman");
+        function perbarui() {
+          var n = document.querySelectorAll(".kuncup.mekar").length;
+          angka.textContent = n;
+          pesan.hidden = n !== bunga.length;
+        }
+        bunga.forEach(function (b) {
+          b.addEventListener("click", function () {
+            var mekar = b.classList.toggle("mekar");
+            b.setAttribute("aria-pressed", mekar ? "true" : "false");
+            perbarui();
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>
